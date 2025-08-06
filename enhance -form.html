@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enhanced HTML5 Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+    }
+    header, section, footer {
+      margin-bottom: 30px;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 600px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    label {
+      font-weight: bold;
+    }
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 10px;
+    }
+    table {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Student Registration Portal</h1>
+    <p>Welcome! Please fill in the form below to register.</p>
+  </header>
+
+  <section>
+    <h2>📋 List of Required Documents</h2>
+    <ul>
+      <li>National ID / Passport</li>
+      <li>KCSE Certificate</li>
+      <li>Passport-size photo</li>
+      <li>Admission letter (if applicable)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📝 Registration Form</h2>
+    <form action="/submit" method="post">
+      
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="e.g. Jane Doe" required autocomplete="name">
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="e.g. jane@example.com" required autocomplete="email">
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender" required>
+        <option value="">--Select--</option>
+        <option value="female">Female</option>
+        <option value="male">Male</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="+2547XXXXXXXX" pattern="^\+254\d{9}$" required autocomplete="tel">
+
+      <label for="idno">ID/Passport Number:</label>
+      <input type="text" id="idno" name="idno" required>
+
+      <label for="photo">Upload Passport Photo:</label>
+      <input type="file" id="photo" name="photo" accept="image/*" required>
+
+      <label for="comments">Why do you want to join this course?</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Write something..." required></textarea>
+
+      <label for="readonly">Application Status:</label>
+      <input type="text" id="readonly" value="Pending" readonly>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>📊 Available Courses & Fees</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Duration</th>
+          <th>Fee (KES)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Web Development</td>
+          <td>3 months</td>
+          <td>20,000</td>
+        </tr>
+        <tr>
+          <td>Graphic Design</td>
+          <td>2 months</td>
+          <td>15,000</td>
+        </tr>
+        <tr>
+          <td>Data Analysis</td>
+          <td>4 months</td>
+          <td>25,000</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>🎥 Introduction Video</h2>
+    <video controls width="100%">
+      <source src="https://www.youtube.com/watch?v=NXIem0v14x4" title="Intro Video" frameborder="0"
+    
+    </video>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Student Portal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
